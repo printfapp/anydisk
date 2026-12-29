@@ -4,6 +4,8 @@ Find any file on any disk, even unplugged.
 
 AnyDisk scans your files' metadata on each of your disks: names, sizes and dates. Search them all in milliseconds, and it tells you which disk to plug in. Scanning never changes your files, and opens one only to confirm a duplicate. Organize moves files only when you run a rule: you see every move first, and Undo puts them back.
 
+https://github.com/user-attachments/assets/2e9f3b32-f3df-48b5-9e9c-a21d55635d6f
+
 - **Search every disk in milliseconds**, plugged in or not
 - **New disks noticed** when you plug them in
 - **Read-only scans**: AnyDisk never writes to a disk it scans
