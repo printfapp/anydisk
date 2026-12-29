@@ -6,6 +6,8 @@ AnyDisk scans your files' metadata on each of your disks: names, sizes and dates
 
 https://github.com/user-attachments/assets/2e9f3b32-f3df-48b5-9e9c-a21d55635d6f
 
+▶ [Watch it on YouTube](https://youtu.be/Kf-lF-aeE5w): disks added and searched, an unplugged disk still found, a new disk noticed, copies across disks, and Organize's rules, made with a form and in TypeScript.
+
 - **Search every disk in milliseconds**, plugged in or not
 - **New disks noticed** when you plug them in
 - **Read-only scans**: AnyDisk never writes to a disk it scans
