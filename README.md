@@ -4,9 +4,9 @@ Find any file on any disk, even unplugged.
 
 AnyDisk scans your files' metadata on each of your disks: names, sizes and dates. Search them all in milliseconds, and it tells you which disk to plug in. Scanning never changes your files, and opens one only to confirm a duplicate. Organize moves files only when you run a rule: you see every move first, and Undo puts them back.
 
-https://github.com/user-attachments/assets/2e9f3b32-f3df-48b5-9e9c-a21d55635d6f
+https://github.com/user-attachments/assets/7085a713-f8c2-44b2-8a19-50e3818596f0
 
-▶ [Watch it on YouTube](https://youtu.be/Kf-lF-aeE5w): disks added and searched, an unplugged disk still found, a new disk noticed, copies across disks, and Organize's rules, made with a form and in TypeScript.
+▶ [Watch it on YouTube](https://youtu.be/k696UNzP620): disks added and searched, an unplugged disk still found, a new disk noticed, copies across disks, a folder kept up to date with no rescan, and Organize's rules, made with a form and in TypeScript.
 
 - **Search every disk in milliseconds**, plugged in or not
 - **New disks noticed** when you plug them in
