@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0
+
+- **Folders and your computer's drive.** Add any folder (Disks › Add a folder…, or drag one in) or your computer's own drive, beside your disks. Folders don't count toward Free's 3 disks.
+- Each disk and folder's ⋯ menu: check for changes, scan again, choose what to leave out, or remove it. A folder that moved can be located again.
+- Disks scanned by 0.2 are kept up to date from their next full scan, so upgrading doesn't rescan them all at once.
+- Organize: drop a folder from Finder or VS Code onto a folder field, see paths in full, and clear folders that are gone from "Used before".
+- AnyDisk Pro: `anydisk scan` adds a folder, and `anydisk refresh` checks a disk or folder for changes.
+
 ## 0.2.0
 
 - **Organize: rules that move files.** A rule says what goes where, for example "videos in Downloads go to Movies". Make one by answering a few questions, start from a ready-made one, or write it in TypeScript in the built-in editor, which suggests as you type and catches a misspelled name. The folders come in when it runs, so one rule works for Downloads today and Desktop tomorrow.
