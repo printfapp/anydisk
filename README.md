@@ -10,13 +10,14 @@ https://github.com/user-attachments/assets/2e9f3b32-f3df-48b5-9e9c-a21d55635d6f
 
 - **Search every disk in milliseconds**, plugged in or not
 - **New disks noticed** when you plug them in
+- **Folders and your computer's drive** too, kept up to date by themselves: only what changed is read again
 - **Read-only scans**: AnyDisk never writes to a disk it scans
 - **Organize**: rules that move files, made with a few answers or written in TypeScript, with a preview first and Undo
 - **Watches** (Pro): rules that run by themselves, when files arrive, on a schedule or when a disk is plugged in
 - **Duplicates report** across disks (Pro): it never deletes anything
 - **Command line and MCP** for AI assistants (Pro), rules included
 
-macOS (Apple Silicon and Intel), Windows and Linux. Free for up to 3 disks; AnyDisk Pro, $9.90 once with lifetime upgrades, for any number.
+macOS (Apple Silicon and Intel), Windows and Linux. Free for up to 3 disks (folders don't count); AnyDisk Pro, $9.90 once with lifetime upgrades, for any number.
 
 **Download:** https://printf.app/anydisk/#download, or the [releases](https://github.com/printfapp/anydisk/releases).
 
