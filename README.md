@@ -2,13 +2,15 @@
 
 Find any file on any disk, even unplugged.
 
-AnyDisk remembers what is on each of your disks: names, sizes and dates. Search them all at once, and it tells you which disk to plug in. It never reads your files and never changes them.
+AnyDisk scans your files' metadata on each of your disks: names, sizes and dates. Search them all in milliseconds, and it tells you which disk to plug in. Scanning never changes your files, and opens one only to confirm a duplicate. Organize moves files only when you run a rule: you see every move first, and Undo puts them back.
 
-- **Search every disk at once**, plugged in or not
+- **Search every disk in milliseconds**, plugged in or not
 - **New disks noticed** when you plug them in
-- **Read only**: AnyDisk never writes to a disk it scans
+- **Read-only scans**: AnyDisk never writes to a disk it scans
+- **Organize**: rules that move files, made with a few answers or written in TypeScript, with a preview first and Undo
+- **Watches** (Pro): rules that run by themselves, when files arrive, on a schedule or when a disk is plugged in
 - **Duplicates report** across disks (Pro): it never deletes anything
-- **Command line and MCP** for AI assistants (MCP is Pro)
+- **Command line and MCP** for AI assistants (Pro), rules included
 
 macOS (Apple Silicon and Intel), Windows and Linux. Free for up to 3 disks; AnyDisk Pro, $9.90 once with lifetime upgrades, for any number.
 
